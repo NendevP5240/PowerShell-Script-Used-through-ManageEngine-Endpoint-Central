@@ -1,0 +1,9 @@
+# PowerShell / local artifacts
+*.log
+*.tmp
+*.bak
+*.zip
+.env
+*.secret
+secrets.*
+credentials.*
